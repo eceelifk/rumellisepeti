@@ -1,0 +1,116 @@
+[
+    {
+        "id": "ord-1001",
+        "orderNumber": "RS-482910",
+        "date": "2026-12-01T18:30:00.000Z",
+        "status": "Teslim Edildi",
+        "items": [
+            {
+                "productId": "p7",
+                "quantity": 2,
+                "size": "Büyük",
+                "extras": ["Ekstra Peynir", "Bacon"],
+                "note": "Turşusu bol olsun",
+                "price": 341
+            },
+            {
+                "productId": "p20",
+                "quantity": 2,
+                "size": null,
+                "extras": [],
+                "note": "",
+                "price": 50
+            }
+        ],
+        "address": {
+            "firstName": "Elif",
+            "lastName": "Yılmaz",
+            "phone": "0555 123 45 67",
+            "city": "İstanbul",
+            "district": "Silivri",
+            "neighborhood": "Alibey Mah.",
+            "fullAddress": "Atatürk Cad. No: 12 Daire: 4"
+        },
+        "paymentMethod": "Kapıda Kredi Kartı",
+        "subtotal": 782,
+        "tax": 78.2,
+        "discount": 0,
+        "total": 860.2
+    },
+    {
+        "id": "ord-1002",
+        "orderNumber": "RS-483045",
+        "date": "2026-12-02T12:15:00.000Z",
+        "status": "Yolda",
+        "items": [
+            {
+                "productId": "p12",
+                "quantity": 1,
+                "size": "Orta",
+                "extras": ["Ekstra Peynir"],
+                "note": "",
+                "price": 341
+            },
+            {
+                "productId": "p23",
+                "quantity": 1,
+                "size": null,
+                "extras": ["Kaymaklı"],
+                "note": "",
+                "price": 215
+            }
+        ],
+        "address": {
+            "firstName": "Elif",
+            "lastName": "Yılmaz",
+            "phone": "0555 123 45 67",
+            "city": "İstanbul",
+            "district": "Silivri",
+            "neighborhood": "Alibey Mah.",
+            "fullAddress": "Atatürk Cad. No: 12 Daire: 4"
+        },
+        "paymentMethod": "Online Ödeme",
+        "subtotal": 556,
+        "tax": 55.6,
+        "discount": 0,
+        "total": 611.6
+    },
+    {
+        "id": "ord-1003",
+        "orderNumber": "RS-483120",
+        "date": "2026-12-02T13:45:00.000Z",
+        "status": "Hazırlanıyor",
+        "items": [
+            {
+                "productId": "p1",
+                "quantity": 1,
+                "size": "Orta",
+                "extras": ["Yoğurt"],
+                "note": "Acısı normal olsun",
+                "price": 430
+            },
+            {
+                "productId": "p18",
+                "quantity": 1,
+                "size": "Büyük",
+                "extras": [],
+                "note": "",
+                "price": 60
+            }
+        ],
+        "address": {
+            "firstName": "Elif",
+            "lastName": "Yılmaz",
+            "phone": "0555 123 45 67",
+            "city": "İstanbul",
+            "district": "Silivri",
+            "neighborhood": "Yeni Mah.",
+            "fullAddress": "Cumhuriyet Sok. No: 8 Daire: 2"
+        },
+        "paymentMethod": "Kapıda Nakit",
+        "subtotal": 490,
+        "tax": 49,
+        "discount": 0,
+        "total": 539
+    }
+]
