@@ -17,13 +17,11 @@ const Navbar = () => {
     const isActive = (path) => location.pathname === path;
 
     return (
-        <nav className="sticky top-0 z-40 bg-white border-b-2 border-ana-renk-600 shadow-sm">
+        <nav className="sticky top-0 z-40 bg-white border-b border-gray-100 shadow-sm">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex justify-between items-center h-16">
                     <Link to="/" className="flex items-center gap-2 text-2xl font-bold text-ana-renk-600">
-                        <span className="p-1.5 rounded-lg bg-ana-renk-600 text-white">
-                            <UtensilsCrossed size={20} />
-                        </span>
+                        <UtensilsCrossed size={24} />
                         <span>RumeliSepeti</span>
                     </Link>
 
@@ -34,10 +32,8 @@ const Navbar = () => {
                                 key={link.to}
                                 to={link.to}
                                 className={cn(
-                                    'text-sm font-medium transition-colors px-3 py-1.5 rounded-lg',
-                                    isActive(link.to)
-                                        ? 'bg-ana-renk-600 text-white font-semibold'
-                                        : 'text-gray-700 hover:text-ana-renk-600 hover:bg-ana-renk-50'
+                                    'text-sm font-medium transition-colors hover:text-ana-renk-600',
+                                    isActive(link.to) ? 'text-ana-renk-600 font-semibold' : 'text-gray-600'
                                 )}
                             >
                                 {link.label}
@@ -51,7 +47,7 @@ const Navbar = () => {
 
                         <button
                             type="button"
-                            className="md:hidden text-ana-renk-600 hover:bg-ana-renk-50 p-1.5 rounded-lg"
+                            className="md:hidden text-gray-600 hover:text-gray-900 p-1"
                             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                             aria-label="Menüyü Aç"
                         >
@@ -63,7 +59,7 @@ const Navbar = () => {
 
             {/* Mobile Hamburger Menu */}
             {isMobileMenuOpen && (
-                <div className="md:hidden bg-white border-t border-ana-renk-100">
+                <div className="md:hidden bg-white border-t border-gray-100">
                     <div className="px-4 py-3 space-y-1">
                         {navLinks.map((link) => (
                             <Link
@@ -73,8 +69,8 @@ const Navbar = () => {
                                 className={cn(
                                     'block px-3 py-2 rounded-lg text-base font-medium',
                                     isActive(link.to)
-                                        ? 'bg-ana-renk-600 text-white'
-                                        : 'text-gray-700 hover:bg-ana-renk-50 hover:text-ana-renk-600'
+                                        ? 'bg-ana-renk-50 text-ana-renk-600'
+                                        : 'text-gray-700 hover:bg-gray-50'
                                 )}
                             >
                                 {link.label}

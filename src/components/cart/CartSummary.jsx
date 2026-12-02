@@ -7,17 +7,17 @@ const CartSummary = ({ onCheckout, hideCheckoutButton = false, children }) => {
     const { subtotal, tax, discountAmount, total, appliedCoupon } = useCart();
 
     return (
-        <div className="bg-white p-6 rounded-2xl border border-red-100 shadow-sm h-fit">
+        <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm h-fit">
             <h2 className="text-lg font-bold mb-4 text-gray-900">Sipariş Özeti</h2>
 
-            <div className="space-y-2.5 mb-4 pb-4 border-b border-red-100 text-sm">
+            <div className="space-y-2.5 mb-4 pb-4 border-b border-gray-200 text-sm">
                 <div className="flex justify-between text-gray-600">
                     <span>Ara Toplam</span>
                     <span>₺{subtotal.toFixed(2)}</span>
                 </div>
 
                 {discountAmount > 0 && (
-                    <div className="flex justify-between text-ana-renk-600 font-medium">
+                    <div className="flex justify-between text-green-600 font-medium">
                         <span>İndirim ({appliedCoupon?.code})</span>
                         <span>-₺{discountAmount.toFixed(2)}</span>
                     </div>

@@ -10,8 +10,8 @@ const ProductCard = ({ product, onAdd }) => {
     const finalPrice = getProductPrice(product);
 
     return (
-        <div className="bg-white rounded-xl overflow-hidden border border-red-100 shadow-sm hover:shadow-md hover:border-ana-renk-300 transition-all flex flex-col">
-            <Link to={`/urun/${id}`} className="block relative aspect-[4/3] overflow-hidden bg-red-50">
+        <div className="bg-white rounded-xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <Link to={`/urun/${id}`} className="block relative aspect-[4/3] overflow-hidden bg-gray-100">
                 <img
                     src={image}
                     alt={name}
@@ -26,7 +26,7 @@ const ProductCard = ({ product, onAdd }) => {
                         <Badge variant="danger">%{discount} İndirim</Badge>
                     )}
                     {isNew && (
-                        <Badge className="bg-white text-ana-renk-600 border border-ana-renk-200">Yeni</Badge>
+                        <Badge variant="success">Yeni</Badge>
                     )}
                 </div>
             </Link>
@@ -52,7 +52,7 @@ const ProductCard = ({ product, onAdd }) => {
                 </p>
 
                 <Button
-                    variant="outline"
+                    variant="secondary"
                     className="w-full hover:bg-ana-renk-600 hover:text-white"
                     onClick={() => onAdd(product)}
                 >
