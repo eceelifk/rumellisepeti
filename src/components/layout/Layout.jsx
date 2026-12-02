@@ -6,9 +6,9 @@ import Toast from '../ui/Toast';
 
 const Layout = () => {
     return (
-        <div className="flex flex-col min-h-screen">
+        <div className="flex flex-col min-h-screen bg-white">
             <Navbar />
-            <main className="flex-grow bg-gray-50">
+            <main className="flex-grow bg-red-50/25">
                 <Outlet />
             </main>
             <Footer />

@@ -14,7 +14,7 @@ const CategoryFilter = ({ categories, selectedCategory, onSelectCategory, varian
                             'px-3 py-1.5 rounded-full text-sm font-medium border transition-colors',
                             selectedCategory === cat.id
                                 ? 'bg-ana-renk-600 text-white border-ana-renk-600'
-                                : 'bg-white text-gray-600 border-gray-200 hover:bg-gray-50'
+                                : 'bg-white text-gray-700 border-red-200 hover:bg-ana-renk-50'
                         )}
                     >
                         {cat.name}
@@ -34,8 +34,8 @@ const CategoryFilter = ({ categories, selectedCategory, onSelectCategory, varian
                     className={cn(
                         'w-full text-left px-4 py-2.5 rounded-lg transition-colors font-medium text-sm',
                         selectedCategory === cat.id
-                            ? 'bg-ana-renk-50 text-ana-renk-700 font-semibold'
-                            : 'text-gray-600 hover:bg-gray-100'
+                            ? 'bg-ana-renk-600 text-white font-semibold'
+                            : 'text-gray-700 hover:bg-ana-renk-50 hover:text-ana-renk-700'
                     )}
                 >
                     {cat.name}
