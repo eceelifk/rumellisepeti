@@ -10,12 +10,12 @@ import { useToast } from '../context/ToastContext';
 import { getProductPrice } from '../utils/price';
 
 const categories = [
-    { name: 'Ana Yemekler', image: '/images/products/hunkar-begendi.png' },
+    { name: 'Ana Yemekler', image: '/images/products/adana-kebap.png' },
     { name: 'Burgerler', image: '/images/products/classic-cheeseburger.png' },
     { name: 'Pizzalar', image: '/images/products/pepperoni-pizza.png' },
-    { name: 'Salatalar', image: '/images/products/ton-balikli-salata.png' },
-    { name: 'İçecekler', image: '/images/products/limonata.png' },
-    { name: 'Tatlılar', image: '/images/products/san-sebastian.png' },
+    { name: 'Salatalar', image: '/images/products/coban-salata.png' },
+    { name: 'İçecekler', image: '/images/products/coca-cola.png' },
+    { name: 'Tatlılar', image: '/images/products/fistikli-baklava.png' },
 ];
 
 const Home = () => {
@@ -46,7 +46,7 @@ const Home = () => {
             {/* Restoran Tanıtım Banner'ı ve Arama Çubuğu */}
             <section className="relative py-20 md:py-28 flex items-center justify-center bg-gray-900 overflow-hidden">
                 <img
-                    src="/images/products/hunkar-begendi.png"
+                    src="/images/products/iskender-kebap.png"
                     alt="RumeliSepeti Banner"
                     className="absolute inset-0 w-full h-full object-cover opacity-35"
                 />
