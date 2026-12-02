@@ -25,7 +25,7 @@ const Navbar = () => {
                         <span>RumeliSepeti</span>
                     </Link>
 
-                    {/* Desktop Links */}
+                    {/* Masaüstü Menü Linkleri */}
                     <div className="hidden md:flex items-center gap-8">
                         {navLinks.map((link) => (
                             <Link
@@ -41,7 +41,7 @@ const Navbar = () => {
                         ))}
                     </div>
 
-                    {/* Right Side: Cart & Mobile Menu Button */}
+                    {/* Sağ Alan: Sepet ve Mobil Menü Butonu */}
                     <div className="flex items-center gap-4">
                         <CartIcon />
 
@@ -57,7 +57,7 @@ const Navbar = () => {
                 </div>
             </div>
 
-            {/* Mobile Hamburger Menu */}
+            {/* Mobil Hamburger Menü */}
             {isMobileMenuOpen && (
                 <div className="md:hidden bg-white border-t border-gray-100">
                     <div className="px-4 py-3 space-y-1">
